@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="css/style.css" type="text/css" />
+    <title>rbeygroup</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="header" id="header">
+        <div class="header__top">
+            <div class="container header__top-inner">
+                <p class="header__top-text header__top-address">Москва, ул. Казакова д 6с1</p>
+                <p class="header__top-text">Пн-Пт с 9 до 18.00</p>
+                <a class="header__top-email" href="mailto:ilyarozhkooov@gmail.com">ilyarozhkooov@gmail.com</a>
+            </div>
+        </div>
+        <div class="header__bottom">
+            <div class="container">
+                <div class="header__bottom-inner">
+                    <a href="#" class="header__logo">
+                        <img class="header__logo-img header__logo-img--left" src="./img/logo-without-text-and-bg.png" alt="Главная страница" width="80">
+                        <img class="header__logo-img header__logo-img--right" src="./img/logo-text-without-bg.webp" alt="" width="174">
+                    </a>
+                    <nav class="header__nav">
+                        <ul>
+                            <li>
+                                <a href="./">Главная</a>
+                            </li>
+                            <li>
+                                <a href="./#about">О нас</a>
+                            </li>
+                            <li>
+                                <a href="./#articles">Статьи</a>
+                            </li>
+                            <li>
+                                <a href="./#footer">Контакты</a>
+                            </li>
+                        </ul>
+                    </nav>
+                    <div class="header__contacts">
+                        <a href="tel:+79166038855" class="header__phone">+7 (916) 603 88 55</a>
+                        <button class="btn header__callback" data-modal="callback">Обратный звонок</button>
+                    </div>
+                    <button class="header__burger" aria-label="Открыть меню" title="Открыть меню"></button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div class="header-modal" id="header-modal">
+        <button class="header-modal__close"></button>
+        <div class="header-modal__content">
+    
+        </div>
+    </div>    <div class="top-wrapper" id="top-wrapper">
+        <div class="top-blur">
+            <div class="top">
+                <div class="container top__inner">
+                    <div class="top__content">
+                        <p class="top__title">Помогаем экономить ваше время и деньги</p>
+                        <p class="top__descr">Юридическое, бухгалтерское, кадровое сопровождение</p>
+                        <button class="btn top__btn" data-modal="request">Бесплатная консультация</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div><section class="about" id="about">
+        <div class="about__top">
+            <div class="container about__top-inner">
+                <div class="about__content">
+                    <p class="about__slug">Лучший закон и Адвокат для всех</p>
+                    <h2 class="about__title">Большой спектр юридических услуг</h2>
+                    <div class="about__descr">
+                        <p>
+                            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Impedit esse optio animi maxime quasi
+                            autem iure officiis tempore cumque exercitationem, vel voluptate assumenda nam cum consequatur
+                            iste
+                            nihil atque aperiam.
+                        </p>
+                        <p>
+                            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Impedit esse optio animi maxime quasi
+                            autem iure officiis tempore cumque exercitationem, vel voluptate assumenda nam cum consequatur
+                            iste
+                            nihil atque aperiam.
+                        </p>
+                    </div>
+                    <ul class="about__list">
+                        <li class="about__list-item">
+                            Бесплатная консультация
+                        </li>
+                        <li class="about__list-item">
+                            Поддержка 24/7
+                        </li>
+                        <li class="about__list-item">
+                            Профессиональная команда
+                        </li>
+                        <li class="about__list-item">
+                            Выиграли 1000+ дел
+                        </li>
+                        <li class="about__list-item">
+                            Поддержка 24/7
+                        </li>
+                        <li class="about__list-item">
+                            lorem bla
+                        </li>
+                        <li class="about__list-item">
+                            lorem bla
+                        </li>
+                        <li class="about__list-item">
+                            lorem bla
+                        </li>
+                    </ul>
+                </div>
+                <div class="about__pic">
+                    <img class="about__img" src="./img/about-decor-2.webp" alt="" width="500">
+                </div>
+            </div>
+        </div>
+        <!-- <div class="about__bottom">
+            <div class="container">
+                <p class="about__bottom-title">Необходима Консультация? Обращайтесь</p>
+                <p class="about__bottom-descr">Разберём вашу ситуацию. По результатам консультации вы получите полное
+                    понимание о перспективах Вашего дела, стоимость услуг</p>
+                <form class="about__form">
+                    <div class="about__form-row">
+                        <input class="about__input" type="text" name="name" placeholder="Введите ваше Имя*">
+                        <input class="about__input" type="tel" tel="tel" placeholder="Введите ваш Телефон*">
+                        <input class="about__input" type="email" tel="email" placeholder="Введите ваш Email">
+                    </div>
+                    <label class="about__policy">
+                        <input class="about__check" type="checkbox" name="policy">
+                        <span class="about__check-fake"></span>
+                        <span class="about__policy-text">Отставляя заявку вы соглашаетесь с использованием <a href="#">Политики персональных данных</a></span>
+                    </label>
+                    <button class="btn about__form-btn">Отправить</button>
+                </form>
+            </div>
+        </div> -->
+    </section><!-- <section class="articles" id="articles">
+        <div class="container">
+            <h2 class="articles__title">
+                Наши статьи
+            </h2>
+            <div class="articles__grid">
+                <div class="articles__item">
+                    <div class="articles__pic">
+                        <img class="articles__img" src="./img/top-bg.webp" alt="Фото статьи" width="500">
+                    </div>
+                    <h3 class="articles__item-title">Кадровый аудит</h3>
+                    <p class="articles__date">03.09.2020</p>
+                    <p class="articles__descr">
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Accusamus non quis voluptas officia,
+                        eligendi tenetur est cupiditate perspiciatis. Dolorem inventore esse alias, enim est laborum labore
+                        consequatur explicabo doloremque nesciunt.
+                    </p>
+                    <a class="articles__link" href="#">Читать подробнее</a>
+                </div>
+                <div class="articles__item">
+                    <div class="articles__pic">
+                        <img class="articles__img" src="./img/top-bg.webp" alt="Фото статьи" width="500">
+                    </div>
+                    <h3 class="articles__item-title">Кадровый аудит</h3>
+                    <p class="articles__date">03.09.2020</p>
+                    <p class="articles__descr">
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Accusamus non quis voluptas officia,
+                        eligendi tenetur est cupiditate perspiciatis. Dolorem inventore esse alias, enim est laborum labore
+                        consequatur explicabo doloremque nesciunt.
+                    </p>
+                    <a class="articles__link" href="#">Читать подробнее</a>
+                </div>
+                <div class="articles__item">
+                    <div class="articles__pic">
+                        <img class="articles__img" src="./img/top-bg.webp" alt="Фото статьи" width="500">
+                    </div>
+                    <h3 class="articles__item-title">Кадровый аудит</h3>
+                    <p class="articles__date">03.09.2020</p>
+                    <p class="articles__descr">
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Accusamus non quis voluptas officia,
+                        eligendi tenetur est cupiditate perspiciatis. Dolorem inventore esse alias, enim est laborum labore
+                        consequatur explicabo doloremque nesciunt.
+                    </p>
+                    <a class="articles__link" href="#">Читать подробнее</a>
+                </div>
+                <div class="articles__item">
+                    <div class="articles__pic">
+                        <img class="articles__img" src="./img/top-bg.webp" alt="Фото статьи" width="500">
+                    </div>
+                    <h3 class="articles__item-title">Кадровый аудит</h3>
+                    <p class="articles__date">03.09.2020</p>
+                    <p class="articles__descr">
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Accusamus non quis voluptas officia,
+                        eligendi tenetur est cupiditate perspiciatis. Dolorem inventore esse alias, enim est laborum labore
+                        consequatur explicabo doloremque nesciunt.
+                    </p>
+                    <a class="articles__link" href="#">Читать подробнее</a>
+                </div>
+                <div class="articles__item">
+                    <div class="articles__pic">
+                        <img class="articles__img" src="./img/top-bg.webp" alt="Фото статьи" width="500">
+                    </div>
+                    <h3 class="articles__item-title">Кадровый аудит</h3>
+                    <p class="articles__date">03.09.2020</p>
+                    <p class="articles__descr">
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Accusamus non quis voluptas officia,
+                        eligendi tenetur est cupiditate perspiciatis. Dolorem inventore esse alias, enim est laborum labore
+                        consequatur explicabo doloremque nesciunt.
+                    </p>
+                    <a class="articles__link" href="#">Читать подробнее</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="reviews">
+        <div class="container">
+            <h2 class="reviews__title">Нас рекомендуют!</h2>
+            <p class="reviews__descr">Поручите нашей команде решить Ваши проблемы и занимайтесь основным направлением
+                бизнеса. </p>
+            <div class="reviews__items">
+                <div class="reviews__slider swiper">
+                    <div class="swiper-wrapper">
+                        <a href="./img/icons/rectangle.svg" class="swiper-slide glightbox">
+                            <img class="reviews__img" src="./img/icons/rectangle.svg" alt="some review">
+                        </a>
+                        <a href="./img/icons/rectangle.svg" class="swiper-slide glightbox">
+                            <img class="reviews__img" src="./img/icons/rectangle.svg" alt="some review">
+                        </a>
+                        <a href="./img/icons/rectangle.svg" class="swiper-slide glightbox">
+                            <img class="reviews__img" src="./img/icons/rectangle.svg" alt="some review">
+                        </a>
+                        <a href="./img/icons/rectangle.svg" class="swiper-slide glightbox">
+                            <img class="reviews__img" src="./img/icons/rectangle.svg" alt="some review">
+                        </a>
+                        <a href="./img/icons/rectangle.svg" class="swiper-slide glightbox">
+                            <img class="reviews__img" src="./img/icons/rectangle.svg" alt="some review">
+                        </a>
+                        <a href="./img/icons/rectangle.svg" class="swiper-slide glightbox">
+                            <img class="reviews__img" src="./img/icons/rectangle.svg" alt="some review">
+                        </a>
+                    </div>
+                </div>
+                <button class="reviews__prev" aria-label="Предыдущий слайд" title="Предыдущий слайд"></button>
+                <button class="reviews__next" aria-label="Предыдущий слайд" title="Следующий слайд"></button>
+            </div>
+        </div>
+    </section> -->
+    <!-- <footer class="footer" id="footer">
+    <div class="footer__top">
+        <div class="container footer__top-inner">
+            <a href="#" class="footer__logo">
+                <img src="./img/logo-resized.png" alt="Главная страница" width="150px" alt="Главная страница">
+            </a>
+            <p class="footer__descr">Практический опыт – более 20 лет. Оказываем юридическую помощь по уголовным,
+                гражданским делам и арбитражным спорам</p>
+            <div class="footer__contacts">
+                <p class="footer__phone">Телефон:<br><a href="tel:+79166038855">+7 (916) 603 88 55</a></p>
+                <ul class="footer__social">
+                    <li class="footer__social-item">
+                        <a href="#" class="footer__social-link footer__social-link--tg" aria-label="Написать"></a>
+                    </li>
+                    <li class="footer__social-item">
+                        <a href="#" class="footer__social-link footer__social-link--whatsup" aria-label="Написать"></a>
+                    </li>
+                    <li class="footer__social-item">
+                        <a href="#" class="footer__social-link footer__social-link--vk" aria-label="Написать"></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="footer__bottom">
+        <div class="container">
+            <p class="footer__copy">
+                Юридическая компания "rbeygroup" © Все права защищены,2025 г.
+            </p>
+        </div>
+    </div>
+</footer> -->
+    <div class="form-popup" id="callback">
+        <div class="form-popup__inner">
+            <form class="form-popup__elem" data-send>
+                <input type="hidden" name="form-name" value="Заказать звонок">
+                <p class="form-popup__title">Обратный звонок</p>
+                <input class="form-popup__input" type="text" name="name" placeholder="Ваше имя*">
+                <input class="form-popup__input" type="tel" name="tel" placeholder="Ваш телефон*">
+                <button class="form-popup__submit" type="submit">Отправить</button>
+                <label class="form-popup__policy">
+                    <input class="form-popup__check" type="checkbox" name="policy">
+                    <span class="form-popup__check-fake"></span>
+                    <span class="form-popup__policy-text">Отставляя заявку вы соглашаетесь с использованием <a href="#">Политики
+                            персональных данных</a></span>
+                </label>
+            </form>
+        </div>
+        <button class="form-popup__close" aria-label="Закрыть окно"></button>
+    </div>
+    <div class="form-popup" id="request">
+        <div class="form-popup__inner">
+            <form class="form-popup__elem" data-send>
+                <input type="hidden" name="form-name" value="Заказать звонок">
+                <p class="form-popup__title">Заказать звонок</p>
+                <input class="form-popup__input" type="text" name="name" placeholder="Ваше имя*">
+                <input class="form-popup__input" type="tel" name="tel" placeholder="Ваш телефон*">
+                <input class="form-popup__input" type="email" name="email" placeholder="Ваш Email">
+                <button class="form-popup__submit" type="submit">Отправить</button>
+                <label class="form-popup__policy">
+                    <input class="form-popup__check" type="checkbox" name="policy">
+                    <span class="form-popup__check-fake"></span>
+                    <span class="form-popup__policy-text">Отставляя заявку вы соглашаетесь с использованием <a href="#">Политики
+                            персональных данных</a></span>
+                </label>
+            </form>
+        </div>
+        <button class="form-popup__close" aria-label="Закрыть окно"></button>
+    </div>    <script src="./js/main.js"></script>
+</body>
+
+</html>
